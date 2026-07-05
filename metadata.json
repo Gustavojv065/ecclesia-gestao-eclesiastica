@@ -1,0 +1,6 @@
+{
+  "name": "Eclésia - Gestão Eclesiástica",
+  "description": "Sistema SaaS completo de gestão eclesiástica multi-igrejas (Matriz e Congregações) com gerenciamento de membros, finanças, patrimônio, escola dominical e permissões ACL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
